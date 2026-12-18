@@ -1,0 +1,49 @@
+#include <physical_layouts.dtsi>
+
+/ {
+    temper_layout: temper_layout {
+        compatible = "zmk,physical-layout";
+        display-name = "Bad Temper";
+        transform = <&default_transform>;
+        kscan = <&kscan0>;
+
+        // Key positions match default_transform and temper.json.
+        //                    w   h     x     y    rot    rx    ry
+        keys = <&key_physical_attrs     100      94       0     103       0       0       0> // L1
+             , <&key_physical_attrs     100      94     100      36       0       0       0> // L2
+             , <&key_physical_attrs     100      94     200       3       0       0       0> // L3
+             , <&key_physical_attrs     100      94     300      40       0       0       0> // L4
+             , <&key_physical_attrs     100      94     400      53       0       0       0> // L5
+             , <&key_physical_attrs     100      94     890      53       0       0       0> // R5
+             , <&key_physical_attrs     100      94     990      40       0       0       0> // R4
+             , <&key_physical_attrs     100      94    1090       3       0       0       0> // R3
+             , <&key_physical_attrs     100      94    1190      36       0       0       0> // R2
+             , <&key_physical_attrs     100      94    1290     103       0       0       0> // R1
+             , <&key_physical_attrs     100      94       0     197       0       0       0> // L6
+             , <&key_physical_attrs     100      94     100     131       0       0       0> // L7
+             , <&key_physical_attrs     100      94     200      97       0       0       0> // L8
+             , <&key_physical_attrs     100      94     300     134       0       0       0> // L9
+             , <&key_physical_attrs     100      94     400     147       0       0       0> // L10
+             , <&key_physical_attrs     100      94     890     147       0       0       0> // R10
+             , <&key_physical_attrs     100      94     990     134       0       0       0> // R9
+             , <&key_physical_attrs     100      94    1090      97       0       0       0> // R8
+             , <&key_physical_attrs     100      94    1190     131       0       0       0> // R7
+             , <&key_physical_attrs     100      94    1290     197       0       0       0> // R6
+             , <&key_physical_attrs     100      94       0     292       0       0       0> // L11
+             , <&key_physical_attrs     100      94     100     225       0       0       0> // L12
+             , <&key_physical_attrs     100      94     200     192       0       0       0> // L13
+             , <&key_physical_attrs     100      94     300     228       0       0       0> // L14
+             , <&key_physical_attrs     100      94     400     242       0       0       0> // L15
+             , <&key_physical_attrs     100      94     890     242       0       0       0> // R15
+             , <&key_physical_attrs     100      94     990     228       0       0       0> // R14
+             , <&key_physical_attrs     100      94    1090     192       0       0       0> // R13
+             , <&key_physical_attrs     100      94    1190     225       0       0       0> // R12
+             , <&key_physical_attrs     100      94    1290     292       0       0       0> // R11
+             , <&key_physical_attrs     100      94     331     339       0       0       0> // L16
+             , <&key_physical_attrs     100      94     442     354    1500     492     401> // L17
+             , <&key_physical_attrs     100      94     545     395    3000     595     442> // L18
+             , <&key_physical_attrs     100      94     745     395 (-3000)     795     442> // R18
+             , <&key_physical_attrs     100      94     848     354 (-1500)     898     401> // R17
+             , <&key_physical_attrs     100      94     959     339       0       0       0>; // R16
+    };
+};
