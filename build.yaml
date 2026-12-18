@@ -16,7 +16,10 @@ include:
   - board: nice_nano//zmk
     shield: temper_left
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_TRANSPORT_BLE=y
+    cmake-args: >-
+      -DCONFIG_ZMK_STUDIO=y
+      -DCONFIG_ZMK_STUDIO_TRANSPORT_BLE=y
+      -DCONFIG_ZMK_STUDIO_RPC_TX_BUF_SIZE=4096
 
   - board: nice_nano//zmk
     shield: temper_right
