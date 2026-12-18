@@ -30,7 +30,13 @@
             flavor = "hold-preferred";
             bindings = <&mo>, <&kp>;
         };
-        copy_paste: copy_paste {
+        copy_paste_win: copy_paste_win {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <200>;
+            bindings = <&copy_hold 4 LC(C)>, <&kp LC(V)>;
+        };
+        copy_paste_mac: copy_paste {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
             tapping-term-ms = <200>;
@@ -47,7 +53,7 @@
                 &kp Q                 &kp W                 &kp E                 &kp R                 &kp T    &kp Y                 &kp U                 &kp I                 &kp O                 &kp P
                 &mt LALT A            &mt LGUI S            &mt LCTRL D           &mt LSHIFT F          &kp G    &kp H                 &mt LSHIFT J          &mt LCTRL K           &mt LGUI L            &mt LALT SEMI
                 &kp Z                 &kp X                 &kp C                 &kp V                 &kp B    &kp N                 &kp M                 &kp COMMA             &kp DOT               &kp SLASH
-                &none                 &lt 3 ESC             &kp ENTER    &kp SPACE             &lt 2 BSPC            &kp TAB
+                &copy_paste_win       &lt 3 ESC             &kp ENTER    &kp SPACE             &lt 2 BSPC            &kp TAB
             >;
         };
 
@@ -57,7 +63,7 @@
                 &trans                &trans                &trans                &trans                &trans    &trans                &trans                &trans                &trans                &trans
                 &mt LCTRL A           &mt LALT S            &mt LGUI D            &mt LSHIFT F          &kp G    &trans                &mt LSHIFT J          &mt LGUI K            &mt LALT L            &mt LCTRL SEMI
                 &trans                &trans                &trans                &trans                &trans    &trans                &trans                &trans                &trans                &trans
-                &copy_paste           &trans                &trans    &trans                &trans                &trans
+                &copy_paste_mac       &trans                &trans    &trans                &trans                &trans
             >;
         };
 
