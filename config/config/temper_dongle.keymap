@@ -1,0 +1,3 @@
+// Reuse the personal keymap for the USB dongle central.
+// Edit temper.keymap only; all normal and dongle builds stay in sync.
+#include "temper.keymap"
